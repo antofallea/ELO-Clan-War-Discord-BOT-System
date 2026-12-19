@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Jamaicah/Clan-War.git"
+    "url": "git+https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System.git"
   },
-  "author": "",
-  "license": "ISC",
+  "author": "Antonio Fallea",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Jamaicah/Clan-War/issues"
+    "url": "https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System/issues"
   },
-  "homepage": "https://github.com/Jamaicah/Clan-War#readme",
+  "homepage": "https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System#readme",
   "dependencies": {
     "better-sqlite3": "^13.0.3",
     "chalk": "^4.1.2",
